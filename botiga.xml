@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<botiga>
+    <productes>
+        <producte codi="P001" estat="en_estoc">
+            <nom>Portàtil Lenovo</nom>
+            <descripcio>Portàtil amb processador Intel i 16GB de RAM</descripcio>
+            <preu>899.99</preu>
+            <categoria>Informàtica</categoria>
+            <disponibilitat>En estoc</disponibilitat>
+            <imatge>https://exemple.com/lenovo.jpg</imatge>
+        </producte>
+
+        <producte codi="P002" estat="esgotat">
+            <nom>Auriculars Bluetooth</nom>
+            <descripcio>Auriculars sense fils amb cancel·lació de soroll</descripcio>
+            <preu>129.99</preu>
+            <categoria>Accessoris</categoria>
+            <disponibilitat>Esgotat</disponibilitat>
+            <imatge>https://exemple.com/auriculars.jpg</imatge>
+        </producte>
+    </productes>
+</botiga>

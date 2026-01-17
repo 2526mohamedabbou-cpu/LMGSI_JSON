@@ -1,0 +1,42 @@
+{
+  "pokemon": {
+    "id": 1,
+    "name": "Bulbasaur",
+    "category": "Pokémon Semilla",
+    "type": ["Planta", "Veneno"],
+    "height": "0.7 m",
+    "weight": "6.9 kg",
+    "abilities": [
+      "Espesura",
+      "Clorofila"
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 45
+    },
+    "movements": [
+      {
+        "name": "Látigo Cepa",
+        "type": "Planta",
+        "power": 45,
+        "contact": true
+      },
+      {
+        "name": "Placaje",
+        "type": "Normal",
+        "power": 40,
+        "contact": true
+      },
+      {
+        "name": "Drenadoras",
+        "type": "Planta",
+        "power": null,
+        "contact": false
+      }
+    ]
+  }
+}
